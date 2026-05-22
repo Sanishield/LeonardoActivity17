@@ -1,0 +1,9 @@
+1.What is the purpose of Splunk in cybersecurity?
+Splunk is like a security control center:
+It watches everything (logs)
+Detects suspicious activity
+Helps investigate attacks
+And can alert or respond automatically
+2. Why is log monitoring important in SOC operations? Log monitoring is one of the core functions of a Security Operations Center (SOC) because it provides the raw evidence of everything happening in a system or network. Without logs, security teams are essentially blind.
+3. What happens if Splunk services fail to start? If Splunk services fail to start, it’s not just a minor glitch—it can seriously impact security monitoring and SOC operations.
+4. Why should administrator passwords be strong? Administrator passwords need to be strong because they protect the highest level of access in a system. If an attacker gets admin credentials, they don’t just log in—they gain full control.
